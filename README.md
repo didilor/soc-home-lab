@@ -22,6 +22,8 @@ Réseau LAN dédié (`192.168.50.0/24`) derrière un firewall OPNsense faisant o
 | Kali Linux | Poste attaquant | 192.168.50.129 |
 | GLPI | Gestion de parc (Docker) | Port 8080 |
 
+![Architecture du SOC](screenshots/architecture-soc.png)
+
 > Schéma détaillé et choix réseau dans [`docs/architecture.md`](docs/architecture.md)
 
 ## 🧰 Stack technique
@@ -51,6 +53,24 @@ Réseau LAN dédié (`192.168.50.0/24`) derrière un firewall OPNsense faisant o
 - [x] Migration vers serveur physique (Dell PowerEdge R430, Proxmox)
 - [x] Supervision du [lab Zero Trust](https://github.com/didilor/zero-trust-lab) par Wazuh (interconnexion via OPNsense)
 - [x] Exercice PRA/PCA : panne simulée du contrôleur de domaine, reprise en ~23 minutes
+
+## 📸 Captures
+
+**Agents Wazuh connectés (lab SOC et lab Zero Trust)**
+
+![Agents Wazuh](screenshots/wazuh-agents.png)
+
+**Flux automatisé Wazuh → TheHive**
+
+![Flux Wazuh vers TheHive](screenshots/flux-wazuh-thehive.png)
+
+**Alertes Wazuh reçues automatiquement dans TheHive**
+
+![Alertes dans TheHive](screenshots/thehive-alertes.png)
+
+**Résultats de la campagne de phishing GoPhish**
+
+![Résultats GoPhish](screenshots/gophish-resultats.png)
 
 ## 🐛 Problèmes rencontrés et résolus
 
